@@ -28,13 +28,11 @@ level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
 autotag-review: '2026-05-06T02:12:30.619Z'
-source-git-commit: 03d522789acef5234d60733543ad10bf4bb8e092
+source-git-commit: f03009abbb6bf1d008b3ff708ab196a1aefd91ef
 workflow-type: tm+mt
-source-wordcount: 736
-ht-degree: 90%
-
+source-wordcount: '738'
+ht-degree: 89%
 ---
-
 # Explorar modo de texto básico para exibições no Workfront
 
 
@@ -57,9 +55,9 @@ Neste vídeo, você aprenderá:
 * O que é camel case
 * Alguns _blocos de código do modo texto_ que você pode usar em suas exibições de relatórios
 
->[!VIDEO](https://video.tv.adobe.com/v/3470794/?captions=por_br&quality=12&learn=on&enablevpops=0)
+>[!VIDEO](https://video.tv.adobe.com/v/3410571/?quality=12&learn=on&enablevpops=0)
 
-## Atividades “Compreender o modo de texto básico para exibições”
+## Atividades &quot;Explorar modo de texto básico para exibições no Workfront&quot;
 
 ### Tarefa - Visualização das 4 principais
 
